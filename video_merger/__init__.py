@@ -1,0 +1,1 @@
+"""Video merger package."""
