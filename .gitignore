@@ -1,0 +1,23 @@
+*.mp4
+
+# Build artifacts
+/build/
+/dist/
+/dist_new/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging artifacts
+*.spec
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+NUL
